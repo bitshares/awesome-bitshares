@@ -179,6 +179,7 @@ Kibana and ElasticSearch endpoints can be used to query blockchain data and perf
 * [Bitshares Prediction Market Asset UI](https://github.com/BTS-CM/pma) - An application dedicated to prediction market asset functionality on the Bitshares DEX.
 * [BitShares Wallet Browser Extension](https://github.com/pi314x/bitshares-wallet-browser-extension) - Browser extension for the BitShares blockchain - similar to MetaMask but for BitShares DEX. Supports Chrome, Brave, and Firefox.
 * [BitShares Vanilla UI](https://github.com/litepresence/bitshares-vanilla-ui)
+* [CubWallet](https://github.com/CubWallet/cubwallet-extension) - An open-source BitShares wallet as a browser extension - MetaMask style
 
 ### Hosted Wallets
 
