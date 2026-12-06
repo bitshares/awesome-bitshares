@@ -220,7 +220,7 @@ your own research before using them.
 * [bitshares.network](https://bitshares.network) - BitShares network information.
 * [BTS Lens](https://btslens.pages.dev) - BitShares Blockchain explorer.
 * [bitshares-explorer.lovable.app](https://bitshares-explorer.lovable.app) - An [open source](https://github.com/abitmore/lovable-bitshares-explorer) & simple BitShares Blockchain explorer.
-* [BitSharesScan](https://bitsharescan.deed.page) - An [open source](https://github.com/xiao93/bitsharescan) Etherscan style BitShares Blockchain explorer with many features.
+* [BitSharescan.deed.page](https://bitsharescan.deed.page) / [BitSharescan.github.io](https://bitsharescan.github.io) - An [open source](https://github.com/xiao93/bitsharescan) Etherscan style BitShares Blockchain explorer with many features.
 
 ## Libraries
 
